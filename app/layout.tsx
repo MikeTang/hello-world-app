@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Your Work Buddies app",
-  description: "Built with the Work Buddies team.",
+  title: "Hello World App",
+  description: "A dead-simple Next.js app for testing purposes.",
 };
 
 export default function RootLayout({
